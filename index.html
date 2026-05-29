@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>五大联赛赛程</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <button class="theme-toggle" id="themeBtn" title="切换深色/浅色模式"></button>
+
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">2025–2026 赛季</div>
+      <h1>欧洲<span class="gradient-text">五大联赛</span></h1>
+      <p>英超 &middot; 西甲 &middot; 意甲 &middot; 德甲 &middot; 法甲</p>
+    </div>
+  </section>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <button class="nav-tab active" data-league="pl">🏴󠁧󠁢󠁥󠁮󠁧󠁿 英超</button>
+      <button class="nav-tab" data-league="laliga">🇪🇸 西甲</button>
+      <button class="nav-tab" data-league="seriea">🇮🇹 意甲</button>
+      <button class="nav-tab" data-league="bundesliga">🇩🇪 德甲</button>
+      <button class="nav-tab" data-league="ligue1">🇫🇷 法甲</button>
+    </div>
+  </nav>
+
+  <main class="main" id="mainContent">
+    <div class="loading">
+      <div class="loading-ring"></div>
+    </div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
